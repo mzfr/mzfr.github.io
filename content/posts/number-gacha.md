@@ -170,11 +170,15 @@ But as I said, this was a guesstimate from the agent, and it identified more sup
 
 My broader theory about multiples-of-6 didn't really hold up. Some of those numbers were high, but so were 32 and 64, which aren't multiples of 6. Different numbers also appear in different packs, so their final totals depend on what I bought, not just on their normal-roll odds.
 
-One last thing, though: I wonder if the dev wanted the Aughts pack to behave that way, or if it was something they just accepted after deciding the numbers' rarity tiers.
+One last thing, though: I wondered if the dev wanted the Aughts pack to behave that way, or if it was something they just accepted after deciding the numbers' rarity tiers.
 
 Anyways, I was somewhat right, and I was happy that the extra sixes weren't just my imagination. I kept buying a pack where the only common number gets most of the probability, then getting annoyed when it gave me the common number. It might have been quicker to start with my saved data, but well, where's the fun in that?
 
 Still don't like 59, though.
+
+**Update:** I sent Isabel the post, and she replied:
+
+> To answer your question at the end, I was aware of roll probability imbalances with individual numbers (though I had not fully clocked the extent of the 6 situation haha) and was okay with sacrificing that for more consistent rarity distribution overall, since that's what a lot of the game's tuning depended on. I can see how opening the Aughts pack over and over exasperated this tradeoff though. It's an interesting game design problem!
 
 [^gacha]: I guess that is the point of gacha games?
 [^you-are-right]: Actually, now that I think about it, I would have loved that.
